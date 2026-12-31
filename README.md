@@ -7,7 +7,7 @@
 Create a new conda environment:
 
 ```bash
-conda create -n project_env python=3.9
+conda create -n project_env python=3.11
 conda activate project_env
 ```
 
